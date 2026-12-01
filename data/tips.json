@@ -1,1 +1,123 @@
 
+[
+    {
+        "id": 1,
+        "title": "Laundry Without Ruining Your Clothes",
+        "category": "household",
+        "description": "Separate white, dark and coloured clothes before washing. Use 30°C for most everyday clothing and check the washing label. Empty your pockets and avoid putting wool or delicate clothes in the dryer."
+    },
+    {
+        "id": 2,
+        "title": "Understanding Hungarian Cleaning Products",
+        "category": "household",
+        "description": "When shopping, look for mosószer (laundry detergent), öblítő (fabric softener), mosogatószer (dishwashing liquid) and vízkőoldó (limescale remover). Never mix different cleaning chemicals."
+    },
+    {
+        "id": 3,
+        "title": "Dealing With Mould in Your Room",
+        "category": "household",
+        "description": "Ventilate your room regularly, especially after showering or cooking. Avoid drying wet clothes in poorly ventilated rooms. If mould appears or keeps returning, report it to your landlord or dormitory management."
+    },
+    {
+        "id": 4,
+        "title": "Cooking on a Student Budget",
+        "category": "food",
+        "description": "Plan your meals before shopping and buy versatile ingredients such as rice, pasta, eggs, potatoes and frozen vegetables. Cook several portions at once and refrigerate or freeze leftovers safely."
+    },
+    {
+        "id": 5,
+        "title": "Understanding Hungarian Food Labels",
+        "category": "food",
+        "description": "Look for tej (milk), sertéshús (pork), csirke (chicken), cukor (sugar), gluténmentes (gluten-free) and laktózmentes (lactose-free). Use a translation app to check unfamiliar ingredients and allergens."
+    },
+    {
+        "id": 6,
+        "title": "Saving Money on Groceries",
+        "category": "food",
+        "description": "Compare prices at Lidl, Aldi, Penny and other supermarkets. Check weekly discounts and compare the price per kilogram rather than just the package price. Look for discounted products approaching their expiry date."
+    },
+    {
+        "id": 7,
+        "title": "Emergency Numbers in Hungary",
+        "category": "health",
+        "description": "Call 112 in a serious emergency requiring police, ambulance or firefighters. Clearly explain your location, what happened and whether anyone is injured. Save your dormitory or apartment address on your phone."
+    },
+    {
+        "id": 8,
+        "title": "Visiting a Hungarian Pharmacy",
+        "category": "health",
+        "description": "Look for the words gyógyszertár or patika when searching for a pharmacy. Explain your symptoms to the pharmacist and mention any allergies or medications you take. Bring your identification and TAJ card if relevant."
+    },
+    {
+        "id": 9,
+        "title": "What to Do If You Lose Your Documents",
+        "category": "health",
+        "description": "Keep secure digital copies of your important documents. If you lose your passport, contact your embassy. For a lost residence permit, contact the immigration authority. Report theft to the police and block missing bank cards immediately."
+    },
+    {
+        "id": 10,
+        "title": "Managing Homesickness",
+        "category": "wellbeing",
+        "description": "Schedule regular calls with family, cook familiar meals and maintain traditions from home. Join student communities and gradually build friendships. Give yourself time to adjust to your new environment."
+    },
+    {
+        "id": 11,
+        "title": "Making Friends Abroad",
+        "category": "wellbeing",
+        "description": "Attend university orientation programmes, Erasmus events, student clubs and sports activities. Invite classmates for coffee or a study session instead of waiting for others to approach you."
+    },
+    {
+        "id": 12,
+        "title": "Balancing Work and University",
+        "category": "wellbeing",
+        "description": "Plan your working hours around classes and examination periods. Set aside time for sleep, meals and social activities. Inform your employer about important university deadlines in advance."
+    },
+    {
+        "id": 13,
+        "title": "Preparing for Exam Season",
+        "category": "university",
+        "description": "Create a calendar of all examination dates and assignment deadlines. Use active recall, spaced repetition and practice exercises instead of simply rereading lecture slides. Start with the subjects you find most difficult."
+    },
+    {
+        "id": 14,
+        "title": "Managing Your University Administration",
+        "category": "university",
+        "description": "Check Neptun and your university email regularly for course registration, examination registration and important announcements. Save deadlines in your calendar and contact the student services office when you need assistance."
+    },
+    {
+        "id": 15,
+        "title": "Getting Free Academic Support",
+        "category": "university",
+        "description": "Check whether your university offers consultation hours, mentoring, library resources or tutoring programmes. Ask lecturers questions when you struggle with a topic and organise study sessions with classmates."
+    },
+    {
+    "id": 16,
+    "title": "Getting From Budapest Airport to the City",
+    "category": "household",
+    "description": "After collecting your luggage, follow the signs to the bus stops outside Terminal 2. Take the 100E Airport Express to reach the city centre directly. Alternatively, take the 200E bus and transfer to the M3 metro when it is operating. The 100E requires special airport ticket arrangements, while the 200E accepts regular Budapest passes. Check BudapestGO for tickets and routes."
+},
+{
+    "id": 17,
+    "title": "Affordable Supermarkets in Hungary",
+    "category": "food",
+    "description": "Lidl, Aldi and Penny are generally good options for affordable groceries. Tesco, SPAR and Auchan also offer weekly discounts and own-brand products. Compare prices between stores, check promotional leaflets and avoid relying on small convenience stores for your weekly shopping."
+},
+{
+    "id": 18,
+    "title": "Where to Buy Household Essentials",
+    "category": "household",
+    "description": "Visit Pepco, TEDi and Action for affordable kitchen utensils, storage boxes, stationery and household essentials. DM and Rossmann are useful for toiletries, cosmetics and cleaning products. Compare prices before purchasing everything for your new room."
+},
+{
+    "id": 19,
+    "title": "Shopping on Sundays and Public Holidays",
+    "category": "food",
+    "description": "Many supermarkets have shorter opening hours on Sundays and close on Hungarian public holidays. Buy essential groceries in advance, especially before Christmas and Easter. Check store opening hours before leaving home."
+},
+{
+    "id": 20,
+    "title": "Returning Plastic Bottles for Money",
+    "category": "food",
+    "description": "Many drink containers in Hungary include a 50 HUF refundable deposit. Look for the deposit symbol on the packaging and return eligible bottles and cans at REpont machines located in participating supermarkets. Keep the containers undamaged so the machine can recognise them."
+}
+]
